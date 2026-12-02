@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de mantenimiento</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main class="app">
+        <h1>Sistema de mantenimiento</h1>
+
+        <div id="mensaje" class="mensaje oculto" role="alert"></div>
+
+        <section class="bloque">
+            <h2>Nueva Solicitud</h2>
+            <form id="formulario" novalidate>
+                <div class="campo">
+                    <label for="codigo">Código:</label>
+                    <input type="text" id="codigo" placeholder="M01">
+                </div>
+                <div class="campo">
+                    <label for="nombre">Nombre del equipo:</label>
+                    <input type="text" id="nombre" placeholder="Portátil">
+                </div>
+                <div class="campo">
+                    <label for="tipo">Tipo de equipo:</label>
+                    <select id="tipo">
+                        <option value="">Seleccione</option>
+                        <option value="M01">M01 - Computador de escritorio</option>
+                        <option value="M02">M02 - Computador portátil</option>
+                        <option value="M03">M03 - Impresora</option>
+                        <option value="M04">M04 - Equipo de red</option>
+                        <option value="M05">M05 - Servidor</option>
+                    </select>
+                </div>
+                <div class="campo">
+                    <label for="horas">Horas estimadas:</label>
+                    <input type="number" id="horas" placeholder="2">
+                </div>
+                <div class="campo">
+                    <label for="nivel">Nivel de afectación (1-5):</label>
+                    <input type="number" id="nivel" placeholder="4">
+                </div>
+                <div class="campo campo-boton">
+                    <button type="submit" id="btnRegistrar">Registrar solicitud</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="bloque">
+            <h2>Consultar Solicitudes</h2>
+            <div class="consultas">
+                <div class="campo">
+                    <label for="filtroPrioridad">Prioridad:</label>
+                    <select id="filtroPrioridad">
+                        <option value="todas">Todas</option>
+                        <option value="baja">Baja</option>
+                        <option value="media">Media</option>
+                        <option value="alta">Alta</option>
+                    </select>
+                </div>
+                <div class="campo">
+                    <label for="buscarCodigo">Buscar por código:</label>
+                    <input type="text" id="buscarCodigo" placeholder="M03">
+                </div>
+                <div class="campo campo-boton">
+                    <button type="button" id="btnBuscar">Buscar</button>
+                </div>
+            </div>
+
+            <div id="resultadoBusqueda" class="resultado-busqueda oculto"></div>
+
+            <div class="tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Código</th>
+                            <th>Equipo</th>
+                            <th>Tipo</th>
+                            <th>Horas</th>
+                            <th>Prioridad</th>
+                            <th>Costo</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpoTabla"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="bloque">
+            <h2>Equipos registrados</h2>
+            <div id="listaNombres" class="resumen"><p>No hay equipos registrados</p></div>
+        </section>
+
+        <section class="bloque">
+            <h2>Resumen general</h2>
+            <div class="resumen">
+                <div class="indicador"><span>Solicitudes</span><strong id="indTotal">0</strong></div>
+                <div class="indicador"><span>Prioridad alta</span><strong id="indAlta">0</strong></div>
+                <div class="indicador"><span>Horas estimadas</span><strong id="indHoras">0</strong></div>
+                <div class="indicador total"><span>Total</span><strong id="indCosto">$0</strong></div>
+            </div>
+            <button type="button" id="btnLimpiar" class="peligro">Limpiar registros</button>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
