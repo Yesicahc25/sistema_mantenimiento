@@ -20,14 +20,14 @@ Está hecha con HTML, CSS y JavaScript, sin frameworks. Para las alertas usamos 
 proyecto-final/
 ├── index.html
 ├── css/
-│   └── estilos.css
+│   └── styles.css
 ├── js/
 │   └── app.js
 └── Readme.md
 ```
 
 - `index.html`: estructura de la página.
-- `css/estilos.css`: estilos de la interfaz, en tonos morados y lilas.
+- `css/styles.css`: estilos de la interfaz, en tonos morados y lilas.
 - `js/app.js`: lógica de la aplicación.
 
 ## Cómo ejecutarlo

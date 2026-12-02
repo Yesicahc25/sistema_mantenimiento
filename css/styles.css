@@ -23,7 +23,6 @@ h2 { font-size: 1.1rem; margin: 0 0 12px; color: #5b3a8a; }
 
 .bloque { padding: 16px 0; border-top: 1px solid #eadff5; }
 
-/* Formularios */
 #formulario {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -46,7 +45,6 @@ input, select {
     font-size: 0.95rem;
     background: #fdfaff;
 }
-/* Select redondeado en tonos lila */
 select {
     appearance: none;
     -webkit-appearance: none;
@@ -76,7 +74,6 @@ select option {
 }
 select option:checked { background: #d9b8f0; color: #3b2a50; }
 
-/* Lista desplegable también redondeada (Chrome/Edge modernos) */
 @supports (appearance: base-select) {
     select, ::picker(select) { appearance: base-select; }
     select::picker-icon {
@@ -108,14 +105,12 @@ button:hover { background: #e9d0f5; }
 button.peligro { border-color: #eaa3c2; background: #fde8f1; color: #a23b6b; }
 button.peligro:hover { background: #fad3e5; }
 
-/* Mensajes */
 .mensaje { padding: 10px 14px; border-radius: 8px; margin-bottom: 8px; font-size: 0.92rem; }
 .mensaje.error { background: #fde8f1; border: 1px solid #f2b8d1; color: #9c2f5f; }
 .mensaje.exito { background: #ece4fb; border: 1px solid #cdb5ea; color: #5b3a8a; }
 .mensaje.info  { background: #f9ebf6; border: 1px solid #ebc4e2; color: #84407a; }
 .oculto { display: none; }
 
-/* Tabla */
 .tabla-contenedor { overflow-x: auto; margin-top: 12px; }
 table { width: 100%; border-collapse: collapse; }
 th, td { border: 1px solid #e4d6f2; padding: 8px; text-align: center; font-size: 0.92rem; }
@@ -125,7 +120,6 @@ td.vacio { color: #8b7a9e; font-style: italic; }
 .prioridad-media { color: #8a4fc2; font-weight: 600; }
 .prioridad-baja  { color: #6b78c4; font-weight: 600; }
 
-/* Resultado de búsqueda */
 .resultado-busqueda {
     margin-top: 12px;
     padding: 12px 14px;
@@ -135,7 +129,6 @@ td.vacio { color: #8b7a9e; font-style: italic; }
     line-height: 1.6;
 }
 
-/* Resumen */
 .resumen {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -151,7 +144,6 @@ td.vacio { color: #8b7a9e; font-style: italic; }
 .indicador strong { font-size: 1.3rem; }
 .indicador.total strong { color: #5b3a8a; }
 
-/* Tarjetas de equipos registrados */
 .resumen p { grid-column: 1 / -1; margin: 0; color: #8b7a9e; font-style: italic; }
 .tarjeta-equipo strong { font-size: 1.1rem; word-break: break-word; }
 .tarjeta-equipo .etiqueta-prioridad { font-weight: 600; }
